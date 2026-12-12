@@ -4,7 +4,7 @@ Cloud Computing and Cloud Security (26CSCN29H), group project.
 
 ## About this repository
 
-This is my individual repository (Omar Hany, 239372). It holds the **Meal Plan and Shopping List**
+This is my individual repository (Omar Hany). It holds the **Meal Plan and Shopping List**
 service that I built for our team project, with its full commit history.
 
 - Every commit here is mine. The 20 code commits have the same commit ids in the team repository,
